@@ -60,6 +60,46 @@ $ cast <subcommand>
 ### Help
 
 ```shell
+
+# Ingressos NFT
+
+Contrato inteligente para emissão de ingressos como NFTs, desenvolvido em Solidity usando Foundry.
+
+---
+
+## Sobre o Projeto
+
+Este projeto contém um contrato ERC721 para emissão de ingressos NFT, com limite máximo de tickets e preço fixo para mintar. Ideal para eventos que querem distribuir ingressos digitais de forma segura e transparente.
+
+---
+
+## Estrutura do Projeto
+
+- `src/Ingressos.sol` - Contrato principal dos ingressos NFT.
+- `test/Ingressos.t.sol` - Testes unitários usando Foundry.
+- `script/Counter.s.sol` - Script de deploy e interações (exemplo).
+- `foundry.toml` - Configurações do Foundry.
+- `lib/` - Dependências (OpenZeppelin, forge-std).
+
+---
+
+## Pré-requisitos
+
+- [Foundry](https://github.com/foundry-rs/foundry) instalado e configurado.
+- [Git](https://git-scm.com/) instalado.
+- Node.js e npm (se planejar usar front-end).
+- Carteira Ethereum (Metamask, etc) para deploy em testnet/mainnet.
+
+---
+
+## Como Rodar Localmente
+
+1. Clone o repositório:
+
+```bash
+git clone https://github.com/SEU_USUARIO/NOME_DO_REPO.git
+cd NOME_DO_REPO
+
 $ forge --help
 $ anvil --help
 $ cast --help
